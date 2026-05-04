@@ -6,7 +6,7 @@ namespace Dsw2026Ej8
 {
     internal class Problema3
     {
-        public string ComparaCopias(int originalValue, Product product)
+        public string CompararCopias(int originalValue, Product product)
         {
             int _copiaOriginalValue = originalValue;
             _copiaOriginalValue++;
